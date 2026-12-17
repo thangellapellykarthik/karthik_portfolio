@@ -1,5 +1,5 @@
 /**
- * Central portfolio data — generated from Sushmita's resume (Sushmita_dasari.pdf).
+ * Central portfolio data — generated from Karthik's resume (karthik_thangellapelly.pdf).
  * Every fact on the site comes from this file. Update it here and the whole site follows.
  * Nothing here should be added unless it appears on the resume.
  */
@@ -7,58 +7,59 @@
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+  fullName: 'Thangellapelly Karthik',
+  displayName: 'Karthik Thangellapelly',
+  firstName: 'KARTHIK',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A DASARI ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  originalLabel: 'A KARTHIK ORIGINAL',
+  role: 'Aspiring Software Engineer',
+  tagline: ['Full-Stack Developer', 'AI/ML', 'PYTHON DEVELOPER'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+    ' A final-year B.Tech Computer Science student at Vaagdevi College of Engineering With cgpa(8.1), passionate about software development, Python, full-stack technologies and Artificial Intelligence. Experienced in building practical projects, including an AI-based autonomous vehicle during an internship at NIT Warangal.',
+  location: 'HYDERABAD, TELANGANA',
+  email: 'karthikthangelllapelly@gmail.com',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://www.linkedin.com/in/karthik-thangellapelly-0468122a3',
+    github: 'https://github.com/thangellapellykarthik',
   },
-  resumePdf: '/assets/Sushmita_Dasari_Resume.pdf',
+  resumePdf: '/assets/karthik_Resume.pdf',
   portrait: {
     src: '/assets/portrait-720.webp',
     srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    alt: 'Portrait of Sushmita Dasari',
+    alt: 'Portrait of Karthik Thangellapelly',
   },
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
+  interests: ['Full-Stack Development', 'Artificial Intelligence', 'Machine Learning'],
 };
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Artificial Intelligence and Machine Learning',
+    school: 'Vaagdevi College Of Engineering',
+    place: 'Warangal',
+    degree: 'Bachelor of Technology — Computer Science and Engineering',
     period: 'October 2023 – Present',
-    score: 'CGPA 9.10',
+    score: 'CGPA 8.10',
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP — MPC',
+    school: 'GOVT Junior College',
+    place: 'MULUGU',
+    degree: 'MPC',
     period: 'June 2021 – May 2023',
-    score: 'Score 925/1000',
+    score: 'Score 861/1000',
   },
 ];
 
 export const experience = [
   {
-    company: 'Technical Hub Pvt Ltd',
-    role: 'Trainee',
-    place: 'Surampalem, AP',
-    period: 'May 2025 – June 2026',
+    company: 'National Institute of Technology (NIT) Warangal',
+    role: 'AI & Robotics Intern',
+    place: 'Warangal, Telangana',
+    period: 'May 2026 – Jul 2026',
     points: [
-      'Completed one year of intensive Full-Stack Development (FSD) training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive and functional web applications by implementing user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications while applying version control, debugging, and end-to-end development practices.',
+      'Completed a two-month offline internship at NIT Warangal, contributing to the development of an AI-based autonomous robotic vehicle for intelligent campus navigation and surveillance.',
+      'Worked with Python, OpenCV, YOLO, Arduino and computer vision concepts to develop vehicle navigation, obstacle detection and vehicle monitoring capabilities.',
+      'Contributed to a robotic vehicle prototype designed for autonomous movement, obstacle avoidance, parked vehicle detection and parking zone monitoring.',
+      'Collaborated with a team to integrate hardware and software components and test autonomous vehicle functionalities.'
     ],
   },
 ];
@@ -83,22 +84,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'policyguard-ai',
-    title: 'PolicyGuard AI',
+    id: 'HR-companion',
+    title: 'HRCompanion – AI Employee Engagement Platform',
     year: '2026',
-    genre: 'AI • NLP • LLM',
-    logline: 'An AI-powered policy analysis platform across web, browser extension, mobile and desktop applications.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
+    genre: 'GENERATIVE AI • HR TECH • WEB DEVELOPMENT',
+    logline: 'A Generative AI-powered employee engagement platform that simplifies HR support through intelligent conversations, employee feedback and data-driven insights.',
+    stack: ['Python', 'Django', 'Generative AI', 'NLP', 'HTML', 'CSS', 'JavaScript'],
     build: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
+      'Developed an AI-powered HR engagement platform designed to simplify employee interactions and provide quick access to HR information, including company policies, leave, benefits, onboarding and training.',
+    'Designed an intelligent HR chatbot to assist employees with HR-related queries and explored retrieval-augmented generation (RAG) for context-aware responses.',
+    'Integrated employee feedback, surveys and sentiment analysis concepts with dashboards, notifications and reports to support HR teams in understanding employee engagement.',
     ],
     features: [
-      'LLM-based Q&A over policy documents',
-      'Key-information extraction',
-      'REST API integration for 10+ document types',
-      'Web, browser extension, mobile & desktop apps',
-      'Real-time policy insights',
+      'AI-powered HR chatbot for employee queries',
+    'Quick access to company policies and leave information',
+    'Employee benefits, onboarding and training support',
+    'Employee feedback and survey management',
+    'Sentiment analysis for employee feedback',
+    'HR dashboards, notifications and reports',
     ],
     metrics: [
       { value: '500+', label: 'policy documents processed' },
@@ -107,27 +110,29 @@ export const projects: Project[] = [
       { value: '45%', label: 'faster decision turnaround' },
       { value: '8', label: 'policy categories' },
     ],
-    // The resume links to https://github.com/Sushmitadasari/PolicyGuard-AI, which is not public yet (404).
-    // Add `github: 'https://github.com/Sushmitadasari/PolicyGuard-AI',` back once the repo is public.
+    // The resume link:'https://github.com/thangellapellykarthik/karthik_thangellapelly_Resume.git' , which is  public.
+    // Add `github: 'https://github.com/thangellapellykarthik/HRCompanion.git',` back once the repo is public.
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
-    motif: 'shield',
+    motif: 'flow',
   },
   {
-    id: 'payment-gateway',
-    title: 'Payment Gateway System',
+    id: 'autonomous-vehicle',
+    title: 'AI-Based Autonomous Vehicle',
     year: '2026',
-    genre: 'Full-Stack • Fintech • Microservices',
-    logline: 'A full-stack UPI & card payment gateway built around a strict payment state machine.',
-    stack: ['Node.js', 'Express', 'PostgreSQL', 'React', 'Docker'],
+    genre: 'Artificial Intelligence • Robotics • Computer Vision',
+    logline: 'An AI-powered autonomous robotic vehicle designed for intelligent campus navigation, obstacle avoidance and vehicle surveillance.',
+    stack: ['Python', 'OpenCV', 'YOLO', 'Arduino', 'Computer Vision'],
     build: [
-      'Built full-stack UPI & card payment gateway processing 1,000+ transactions at 99.8% uptime with a strict payment state machine (processing → success/failed).',
-      'Dockerized microservice architecture cut deployment setup by 70%; backend optimizations reduced API response time by 40% and tripled throughput under load.',
+       'Contributed to the development of an AI-based autonomous robotic vehicle during a two-month internship at NIT Warangal.',
+    'Worked on computer vision and object detection concepts for obstacle avoidance, vehicle detection and campus surveillance.',
+    'Integrated hardware and software components and participated in testing autonomous vehicle functionalities.',
     ],
     features: [
-      'UPI & card payments',
-      'Strict payment state machine (processing → success / failed)',
-      'Dockerized microservice architecture',
-      'Backend optimizations for load',
+       'Autonomous campus navigation',
+    'Obstacle detection and avoidance',
+    'Vehicle detection and monitoring',
+    'Parking and no-parking zone monitoring',
+    'Computer vision-based surveillance',
     ],
     metrics: [
       { value: '1,000+', label: 'transactions processed' },
@@ -136,37 +141,76 @@ export const projects: Project[] = [
       { value: '40%', label: 'faster API response' },
       { value: '3×', label: 'throughput under load' },
     ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
+    github: 'GitHub: https://github.com/thangellapellykarthik/Autonomous-Vehicle-AI-Internship',
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' },
     motif: 'flow',
   },
   {
-    id: 'multi-tenant-saas',
-    title: 'Multi-Tenant SaaS Platform',
+    id: 'MEDIBOT',
+    title: 'MEDIBOT – AI Healthcare Chatbot',
     year: '2026',
-    genre: 'SaaS • Security • DevOps',
-    logline: 'Shared-database multi-tenancy with strict tenant isolation and 4-level JWT/RBAC.',
-    stack: ['Node.js', 'React', 'PostgreSQL', 'Docker Compose'],
+    genre: 'Artificial Intelligence • Healthcare • Chatbot',
+    logline: 'An AI-powered healthcare chatbot designed to provide users with interactive healthcare information and assistance through conversational technology.',
+    stack: ['Python', 'Django', 'Dialogflow', 'HTML', 'CSS', 'JavaScript'],
     build: [
-      'Architected shared-database multi-tenancy for 50+ concurrent tenants with strict tenant_id isolation and 4-level JWT/RBAC, achieving zero unauthorized-access incidents across 200+ users.',
-      'Implemented Docker Compose one-command deployment, reducing environment setup time from 45 minutes to under 2 minutes.',
+       'Developed an AI-powered healthcare chatbot using Django and Dialogflow to enable interactive conversations and provide healthcare-related information.',
+    'Integrated Dialogflow to understand user queries and generate conversational responses.',
+    'Developed the web application structure with separate modules for administration, chatbot functionality and user interactions.',
     ],
     features: [
-      'Shared-database multi-tenancy',
-      'Strict tenant_id isolation',
-      '4-level JWT / RBAC',
-      'One-command Docker Compose deployment',
+     'AI-powered healthcare chatbot',
+    'Conversational interaction using Dialogflow',
+    'Healthcare information assistance',
+    'Django-based web application',
+    'Separate admin and user modules',
+    'Interactive chatbot interface',
     ],
     metrics: [
-      { value: '50+', label: 'concurrent tenants' },
-      { value: '200+', label: 'users' },
-      { value: '0', label: 'unauthorized-access incidents' },
-      { value: '45m → <2m', label: 'environment setup time' },
+    
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
+    github: 'https://github.com/thangellapellykarthik/Medibot.git',
     palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
-    motif: 'tenants',
+    motif: 'flow',
   },
+  {
+  id: 'DetectDUI',
+  title: 'DetectDUI – AI-Based Drink Driving Detection',
+  year: '2026',
+  genre: 'Artificial Intelligence • Machine Learning • Road Safety',
+  logline: 'An AI-based drink driving detection system focused on improving road safety through contactless driver monitoring and intelligent analysis of driving behavior and physiological signals.',
+  stack: [
+    'Python',
+    'Artificial Intelligence',
+    'Machine Learning',
+    'Deep Learning',
+    'Signal Processing',
+    'CNN'
+  ],
+  build: [
+    'Explored an intelligent approach to detecting potential drink driving using driver physiological signals and steering behavior.',
+    'Studied contactless monitoring techniques for extracting heart rate and respiration rate using in-car Wi-Fi signals.',
+    'Examined the use of steering wheel operation patterns to assess driver psychomotor coordination.',
+    'Explored a C-Attention convolutional neural network approach for combining physiological and driving behavior data.',
+    'Focused on real-time monitoring concepts to support improved road safety and drink driving prevention.'
+  ],
+  features: [
+    'Contactless driver monitoring concept',
+    'Heart rate and respiration rate analysis',
+    'Steering behavior monitoring',
+    'AI-based drink driving detection',
+    'Deep learning-based signal analysis',
+    'Road safety-focused application'
+  ],
+  metrics: [],
+  github: 'https://github.com/thangellapellykarthik/DetectDUI-Drink-Driving-Detection-System.git',
+  palette: {
+    from: '#180909',
+    via: '#702323',
+    to: '#080606',
+    accent: '#ff5b5b'
+  },
+  motif: 'flow',
+},
 ];
 
 export type Achievement = {
@@ -180,62 +224,54 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    id: 'algouniversity',
-    title: 'Tech Fellow',
-    org: 'AlgoUniversity',
-    detail: 'Selected through competitive national selection — advanced DSA, algorithm optimization, and competitive coding.',
-    laurel: 'National Selection',
+    id: 'NIT-warangal-internship',
+    title: 'AI & Robotics Intern',
+    org: 'National Institute of Technology Warangal',
+    detail: 'Completed a two-month offline internship, contributing to an AI-based autonomous robotic vehicle using Python, OpenCV, YOLO and Arduino.',
+    laurel: 'Technical Internship',
   },
   {
-    id: 'flipkart-grid',
-    title: 'Semi-Finalist',
-    org: 'Flipkart GRiD 7.0',
-    detail: 'Competed among top national engineering talent.',
-    laurel: 'Semi-Finalist',
-    link: 'https://drive.google.com/file/d/16pXA2hssyJqlYMr27wfi6U4bjKDLvh9f/view?usp=drive_link',
+    id: 'E-swecha-training',
+    title: 'Technical Training Participant',
+    org: 'ESWECHA ',
+    detail: 'Successfully completed a one-week technical training program and participated in practical learning activities at the SWECHA office Gachibowli, Hyderabad.',
+    laurel: 'One-Week offline Technical Training',
   },
   {
-    id: 'branch-topper',
-    title: 'AIML Branch Topper',
-    org: 'B.Tech AI & ML',
-    detail: '9.24 SGPA for the semester.',
-    laurel: 'Branch Topper',
+    id: 'cisco-certifications',
+    title: 'ACisco Certified Learner',
+    org: 'Cisco Networking Academy',
+    detail: 'Completed technical learning programs in Python Essentials 1, Introduction to Networks, Enterprise Networking, Switching, Routing and Wireless Essentials, and Introduction to Modern AI.',
+    laurel: 'Cisco Certifications',
   },
   {
-    id: 'competitive-coding',
-    title: '850+ Problems Solved',
-    org: 'LeetCode • GFG • CodeChef',
-    detail: 'LeetCode: 350+ DSA problems (peak rating 1442). GFG: 300+ problems (rating 1436). CodeChef: 200+ problems.',
-    laurel: 'Competitive Coding',
-  },
-  {
-    id: 'hackerrank',
-    title: '5-Star Badges',
-    org: 'HackerRank',
-    detail: '5-star badges in C, Python, Java, and SQL.',
-    laurel: 'Four Languages',
+    id: 'infosys-springboard',
+    title: 'Technical Course Certifications',
+    org: 'Infosys Springboard',
+    detail: 'Completed technical learning courses in Python, Java, C Programming, Database Management Systems (DBMS), and Cybersecurity, strengthening programming, database and security fundamentals.',
+    laurel: 'Infosys Springboard Certifications',
   },
 ];
 
 export type Certification = { issuer: string; name: string; link: string };
 
 export const certifications: Certification[] = [
-  { issuer: 'NPTEL', name: 'Database Management System', link: 'https://drive.google.com/file/d/1MqkJHchXeaGD4S8mzPmEGxEYddAsxAjN/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Fundamentals of Artificial Intelligence', link: 'https://drive.google.com/file/d/1GqyUQ-lrE-bHaN457t6fIdssgGG4HMXf/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Deep Learning', link: 'https://drive.google.com/file/d/1PWSRP5SQDPzkoTCF3A24eIJoSpTwgsff/view?usp=sharing' },
-  { issuer: 'AWS', name: 'AWS Certified AI Practitioner', link: 'https://drive.google.com/file/d/1h8e5p0a9T6f5gBaOP2ROfwWHZfkkspGn/view?usp=drive_link' },
-  { issuer: 'AWS', name: 'AWS Academy Graduate – Cloud Foundations', link: 'https://www.credly.com/badges/2d4810f9-3dbe-444d-99b9-61312ea5e7df/public_url' },
-  { issuer: 'MongoDB', name: 'MongoDB Certified Associate Developer', link: 'https://www.credly.com/badges/fd3362bd-743a-4c4d-a68e-b1fdc5d46811/public_url' },
-  { issuer: 'GitHub', name: 'GitHub Foundations', link: 'https://drive.google.com/file/d/1o0fkCAMRWTg1oMwxlqu6t6wnOpBv66Vq/view?usp=sharing' },
-  { issuer: 'Pearson', name: 'IT Specialist – HTML and CSS', link: 'https://www.credly.com/badges/e4a55298-e396-41d8-a032-283aafe9fab7/public_url' },
-  { issuer: 'Oracle', name: 'Java Certified Foundations Associate', link: 'https://drive.google.com/file/d/1g-yyceHtLg_k2RWiOIJqH0MMcGlaH90P/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Oracle Certified Foundations Associate – Database', link: 'https://drive.google.com/file/d/10-DzabbcH2vHrI6bAohoT8czKRZMa2kV/view?usp=drive_link' },
-  { issuer: 'Cisco', name: 'HTML Essentials', link: 'https://www.credly.com/badges/eb27ca95-3b2a-4948-bef9-0385d1d49055/public_url' },
-  { issuer: 'Cisco', name: 'CSS Essentials', link: 'https://www.credly.com/badges/3b37497f-6a61-4889-af3c-ed337a460a0b/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 1', link: 'https://www.credly.com/badges/9cdd4d55-6ecc-463f-b254-811ccdd0539c/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 2', link: 'https://www.credly.com/badges/0e1b036e-4318-4c8e-b750-2aca77314442/public_url' },
-  { issuer: 'Cisco', name: 'Python Essentials 1', link: 'https://www.credly.com/badges/0e21e3eb-d8ef-4770-95d7-dcbd6f8696b1/public_url' },
-  { issuer: 'Udemy', name: 'Microsoft Azure Hands-On Training (AZ-900, AZ-104, AZ-305)', link: 'https://drive.google.com/file/d/1KrXClhY0nJ3Acxs7DioNf4Q1rpaMvgPT/view?usp=sharing' },
+  { issuer: 'NIT', name: 'AI-based autonomus vehicle,smart navigation', link: 'https://drive.google.com/file/d/1JBB4Zd9u5i1-zxz653IDb_33VHeUzHW1/view?usp=drivesdk' },
+  { issuer: 'APPC/TBOCWWB', name: 'AI Data_scientist', link: 'https://drive.google.com/file/d/1EpQfzsdo-7NuJD67oxUEJFyWM1i6Sf42/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'CCNA:introduction to networks', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'Switching,routingand wireless essentials', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'Network security & automation', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'Python essential 1', link:' https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'Python essential 2', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'Data science', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'introduction to modern AI', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'CISCO', name: 'AI Analyze customer reviews', link: 'https://drive.google.com/file/d/1Ymr3Rciohz83nkdYpY8YCfo_BJX8jFe-/view?usp=drivesdk' },
+  { issuer: 'INFOSYS', name: 'Oracle PLSQL', link: 'https://drive.google.com/file/d/11Zzqx6dkz72bv9TMT59zJVQzvy-tfb6m/view?usp=drivesdk' },
+  { issuer: 'IBM', name: 'Customer engagement, problem solving', link: 'https://drive.google.com/file/d/1AzqJuoeLKJhAVpk0PWjCxtuYGOGfwpSL/view?usp=drivesdk' },
+  { issuer: 'INFOSYS', name: 'Python', link: 'https://drive.google.com/file/d/1HYik1zBZed_G5INNv9L-ztgmYSzWh3rQ/view?usp=drivesdk' },
+  { issuer: 'AWS', name: 'AWS cloud foundation', link: 'https://drive.google.com/file/d/1tWXkvzIuWYgzv7oTpFn6UBv8Q7cQLr_S/view?usp=drivesdk' },
+  { issuer: 'HASHGRAPH', name: 'hashgraph developer', link: 'https://drive.google.com/file/d/1Fm1HJEhDLCpwigAfdB4jcxOZlCicMPoK/view?usp=drivesdk' },
+  { issuer: 'SWECHA', name: 'SWECHA WORKSHOP', link: 'https://drive.google.com/file/d/1q0Kiu70REMSd7cyGtw5tg6j07L3gg2Qj/view?usp=drivesdk' },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
@@ -244,13 +280,12 @@ export type SkillCategory = { id: string; title: string; subtitle: string; skill
 export const skillCategories: SkillCategory[] = [
   {
     id: 'languages',
-    title: 'Languages',
-    subtitle: 'Java is the primary language',
+    title: 'programming Languages',
+    subtitle: 'Python is the primary language',
     skills: [
-      { name: 'Java', mono: 'Jv', note: 'Primary' },
-      { name: 'Python', mono: 'Py' },
-      { name: 'C', mono: 'C' },
-      { name: 'C++', mono: 'C+' },
+      { name: 'python', mono: 'py', note: 'Primary' },
+      { name: 'C', mono: 'c' },
+      { name: 'java', mono: 'jv' },
     ],
   },
   {
@@ -281,8 +316,6 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Docker', mono: 'Dk' },
       { name: 'Docker Compose', mono: 'Dc' },
       { name: 'REST APIs', mono: 'Ap' },
-      { name: 'Microservices', mono: 'Ms' },
-      { name: 'JWT Auth', mono: 'Jw' },
       { name: 'Git / GitHub', mono: 'Gt' },
       { name: 'Postman', mono: 'Pm' },
     ],
@@ -318,7 +351,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'System Design', mono: 'Sd' },
       { name: 'Cloud Computing (AWS)', mono: 'Aw' },
-      { name: 'Machine Learning', mono: 'Ml' },
+      { name: 'Artificial intelligence', mono: 'Ml' },
     ],
   },
 ];
@@ -328,27 +361,97 @@ export const skillCategories: SkillCategory[] = [
  * where the skill appears in the projects, certifications or achievements on the resume.
  */
 export const skillEvidence: Record<string, string[]> = {
-  Java: ['Oracle Java Certified Foundations Associate', 'HackerRank 5-star'],
-  Python: ['PolicyGuard AI', 'Cisco Python Essentials 1', 'HackerRank 5-star'],
-  C: ['HackerRank 5-star'],
-  React: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  HTML: ['Pearson IT Specialist – HTML and CSS', 'Cisco HTML Essentials'],
-  CSS: ['Pearson IT Specialist – HTML and CSS', 'Cisco CSS Essentials'],
-  JavaScript: ['Cisco JavaScript Essentials 1 & 2'],
-  'Node.js': ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  'Express.js': ['Payment Gateway System'],
-  Docker: ['Payment Gateway System'],
-  'Docker Compose': ['Multi-Tenant SaaS Platform'],
-  'REST APIs': ['PolicyGuard AI'],
-  Microservices: ['Payment Gateway System'],
-  'JWT Auth': ['Multi-Tenant SaaS Platform'],
-  'Git / GitHub': ['GitHub Foundations'],
-  PostgreSQL: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
-  MongoDB: ['MongoDB Certified Associate Developer'],
-  DBMS: ['NPTEL Database Management System', 'Oracle Database Foundations'],
-  DSA: ['AlgoUniversity Tech Fellow', '850+ problems solved'],
-  'Cloud Computing (AWS)': ['AWS Certified AI Practitioner', 'AWS Academy Cloud Foundations'],
-  'Machine Learning': ['B.Tech AI & ML', 'NPTEL Deep Learning'],
+  Python: [
+    'HRCompanion - AI Employee Engagement Platform',
+    'AI-Based Autonomous Vehicle - NIT Warangal Internship',
+    'Disease Detection Chatbot',
+    'Cisco Python Essentials 1',
+    'Infosys Springboard Python',
+  ],
+
+  C: [
+    'Infosys Springboard C Programming',
+  ],
+
+  Java: [
+    'Infosys Springboard Java Programming',
+  ],
+
+  HTML: [
+    'HRCompanion',
+    'Disease Detection Chatbot',
+    'MEDIBOT',
+  ],
+
+  CSS: [
+    'HRCompanion',
+    'Disease Detection Chatbot',
+    'MEDIBOT',
+  ],
+
+  JavaScript: [
+    'HRCompanion',
+    'Disease Detection Chatbot',
+    'MEDIBOT',
+  ],
+
+  Django: [
+    'HRCompanion',
+    'Disease Detection Chatbot',
+    'MEDIBOT',
+  ],
+
+  'Machine Learning': [
+    'Disease Detection Chatbot',
+    'AI-Based Autonomous Vehicle - NIT Warangal Internship',
+  ],
+
+  'Artificial Intelligence': [
+    'HRCompanion',
+    'MEDIBOT',
+    'AI-Based Autonomous Vehicle - NIT Warangal Internship',
+    'Cisco Introduction to Modern AI',
+  ],
+
+  OpenCV: [
+    'AI-Based Autonomous Vehicle - NIT Warangal Internship',
+  ],
+
+  YOLO: [
+    'AI-Based Autonomous Vehicle - NIT Warangal Internship',
+  ],
+
+  Arduino: [
+    'AI-Based Autonomous Vehicle - NIT Warangal Internship',
+  ],
+
+  MySQL: [
+    'Disease Detection Chatbot',
+  ],
+
+  SQL: [
+    'Database Management Systems',
+  ],
+
+  DBMS: [
+    'Infosys Springboard DBMS',
+  ],
+
+  'Git / GitHub': [
+    'GitHub Personal Projects',
+    'Autonomous Vehicle AI Internship Repository',
+  ],
+
+  'Computer Networks': [
+    'Cisco Introduction to Networks',
+    'Cisco Enterprise Networking',
+    'Cisco Switching and Routing',
+  ],
+
+  Cybersecurity: [
+    'Infosys Springboard Cybersecurity',
+    'Cisco Cybersecurity Training',
+  ],
 };
 
 export type Episode = {
@@ -379,13 +482,13 @@ export const seasons: Season[] = [
     number: 1,
     title: 'The Beginning',
     period: '2021 – 2023',
-    synopsis: 'Intermediate years at Sri Chaitanya Junior College, Kakinada — Mathematics, Physics and Chemistry.',
+    synopsis: 'Intermediate years at GOVT junior college,govindaraopet — Mathematics, Physics and Chemistry.',
     episodes: [
       {
-        code: 'S01 E01',
+        code: '2023',
         title: 'The Foundation',
-        description: 'BIEAP, MPC at Sri Chaitanya Junior College, Kakinada — finishing with a score of 925/1000.',
-        tags: ['MPC', 'BIEAP'],
+        description: 'MPC at GOVT junior college,govindaraopet — finishing with a score of 861/1000.',
+        tags: ['MPC',],
         runtime: 'Jun 2021 – May 2023',
         palette: amber,
       },
@@ -393,113 +496,113 @@ export const seasons: Season[] = [
   },
   {
     number: 2,
-    title: 'Enter: AI & ML',
+    title: 'B.Tech',
     period: '2023 – Present',
-    synopsis: 'B.Tech in Artificial Intelligence and Machine Learning at Aditya Engineering College, Surampalem.',
+    synopsis: 'B.Tech in Computer Science And Engineering at Vaagdevi college of Engineering , Warangal.',
     episodes: [
       {
-        code: 'S02 E01',
+        code: '5122',
         title: 'The Engineer',
-        description: 'Bachelor of Technology in Artificial Intelligence and Machine Learning — CGPA 9.10.',
-        tags: ['B.Tech', 'AI & ML', 'CGPA 9.10'],
+        description: 'Bachelor of Technology in Computer Science And Engineering — CGPA 8.10.',
+        tags: ['B.Tech', 'Computer Science And Engineering', 'CGPA 8.10'],
         runtime: 'Oct 2023 – Present',
         palette: violet,
       },
       {
         code: 'S02 E02',
-        title: 'The Topper',
-        description: 'AIML Branch Topper with a 9.24 SGPA for the semester.',
-        tags: ['9.24 SGPA', 'Branch Topper'],
-        runtime: 'One semester',
+        title: 'NIT Warangal Internship',
+        description: 'Completed a two-month offline internship at NIT Warangal.',
+        tags: ['NIT Warangal', 'AI & Robotics', 'Internship'],
+        runtime: 'May 2026 – June 2026',
         palette: crimson,
       },
       {
         code: 'S02 E03',
-        title: 'The Problem Solver',
-        description: 'LeetCode 350+ (peak 1442), GFG 300+ (1436), CodeChef 200+ and HackerRank 5-star badges in C, Python, Java and SQL.',
-        tags: ['DSA', 'LeetCode', 'GFG', 'CodeChef', 'HackerRank'],
-        runtime: '850+ problems',
+        title: 'The Technology Enthusiast',
+        description: 'Built practical knowledge through technical projects, programming courses and hands-on learning in software development',
+        tags: ['Python', 'Java', 'C', 'AI & ML'],
+        runtime: 'Continuous Learning',
         palette: jade,
       },
     ],
   },
   {
     number: 3,
-    title: 'Learning to Build',
-    period: '2025 – 2026',
-    synopsis: 'One year of intensive Full-Stack Development training as a Trainee at Technical Hub Pvt Ltd.',
-    episodes: [
-      {
-        code: 'S03 E01',
-        title: 'The Trainee',
-        description: 'Intensive Full-Stack Development training covering frontend, backend, database integration and deployment workflows.',
-        tags: ['FSD', 'Frontend', 'Backend', 'Databases'],
-        runtime: 'May 2025 – Jun 2026',
-        palette: ocean,
-      },
-      {
-        code: 'S03 E02',
-        title: 'The Developer',
-        description: 'Developed responsive web applications — user interfaces, server-side logic and database connectivity.',
-        tags: ['React', 'Node.js', 'Express.js'],
-        runtime: 'Technical Hub',
-        palette: violet,
-      },
-      {
-        code: 'S03 E03',
-        title: 'The Deployer',
-        description: 'Deployed and managed web applications with version control, debugging and end-to-end development practices.',
-        tags: ['Git / GitHub', 'Deployment'],
-        runtime: 'Technical Hub',
-        palette: jade,
+  title: 'Building My Skills',
+  period: '2024 – 2026',
+  synopsis: 'Developing software development skills through programming, technical certifications, hands-on projects and practical learning in Artificial Intelligence and Full-Stack Development.',
+  episodes: [
+    {
+      code: 'S03 E01',
+      title: 'The Programmer',
+      description: 'Developed programming fundamentals and problem-solving skills through learning Python, C and Java.',
+      tags: ['Python', 'C', 'Java', 'Programming'],
+      runtime: 'Continuous Learning',
+      palette: ocean,
+    },
+    {
+      code: 'S03 E02',
+      title: 'The Full-Stack Developer',
+      description: 'Built web application projects using Django, HTML, CSS, JavaScript and MySQL, including HRCompanion and MEDIBOT.',
+      tags: ['Django', 'HTML', 'CSS', 'JavaScript', 'MySQL'],
+      runtime: 'Project Experience',
+      palette: violet,
+    },
+    {
+      code: 'S03 E03',
+      title: 'The AI Explorer',
+      description: 'Explored Artificial Intelligence, Machine Learning and Computer Vision through projects including an AI-based autonomous vehicle during an internship at NIT Warangal.',
+      tags: ['Artificial Intelligence', 'Machine Learning', 'OpenCV', 'YOLO'],
+      runtime: 'May 2026 – June 2026',
+      palette: jade,
       },
     ],
   },
   {
     number: 4,
-    title: 'Building Real Products',
-    period: '2026',
-    synopsis: 'Three Originals — an AI platform, a payment gateway and a multi-tenant SaaS — plus national-level recognition.',
-    episodes: [
-      {
-        code: 'S04 E01',
-        title: 'The AI Builder',
-        description: 'PolicyGuard AI — LLM-based Q&A and key-information extraction across 500+ policy documents at 92% accuracy.',
-        tags: ['Python', 'NLP', 'LLM'],
-        runtime: '2026',
-        palette: crimson,
-      },
-      {
-        code: 'S04 E02',
-        title: 'The Architect',
-        description: 'Payment Gateway System and Multi-Tenant SaaS Platform — state machines, microservices, tenant isolation and RBAC.',
-        tags: ['Node.js', 'PostgreSQL', 'Docker'],
-        runtime: '2026',
-        palette: amber,
-      },
-      {
-        code: 'S04 E03',
-        title: 'The Fellow',
-        description: 'Selected as a Tech Fellow at AlgoUniversity and reached the Semi-Finals of Flipkart GRiD 7.0.',
-        tags: ['AlgoUniversity', 'Flipkart GRiD 7.0'],
-        runtime: 'National stage',
-        palette: ocean,
+  title: 'Turning Ideas into Projects',
+  period: '2026',
+  synopsis: 'Building practical software solutions through AI-powered applications, web development and hands-on robotics experience.',
+  episodes: [
+    {
+      code: 'S04 E01',
+      title: 'The AI Innovator',
+      description: 'HRCompanion - Developed a Generative AI-powered employee engagement platform with an HR chatbot, employee feedback, sentiment analysis and HR dashboards.',
+      tags: ['Python', 'Django', 'Generative AI', 'NLP'],
+      runtime: '2026',
+      palette: crimson,
+    },
+    {
+      code: 'S04 E02',
+      title: 'The Project Developer',
+      description: 'Worked on practical applications including MEDIBOT, an AI healthcare chatbot using Django and Dialogflow, and a Disease Detection Chatbot using machine learning concepts.',
+      tags: ['Python', 'Django', 'Dialogflow', 'Machine Learning'],
+      runtime: '2026',
+      palette: amber,
+    },
+    {
+      code: 'S04 E03',
+      title: 'The Robotics Explorer',
+      description: 'Contributed to an AI-based autonomous robotic vehicle during an internship at NIT Warangal, exploring autonomous navigation, obstacle detection and computer vision.',
+      tags: ['Python', 'OpenCV', 'YOLO', 'Arduino'],
+      runtime: 'May 2026 – June 2026',
+      palette: ocean,
       },
     ],
   },
   {
-    number: 5,
-    title: "What's Next",
-    period: 'Now streaming',
-    synopsis: 'The interests on the resume point to the next arc of the story.',
-    episodes: [
-      {
-        code: 'S05 E01',
-        title: 'The Next Chapter',
-        description: 'Exploring System Design, Cloud Computing (AWS) and Machine Learning.',
-        tags: ['System Design', 'AWS', 'Machine Learning'],
-        runtime: 'In production',
-        palette: violet,
+   number: 5,
+  title: "What's Next",
+  period: '2026 – Beyond',
+  synopsis: 'The journey continues with a focus on becoming a skilled Software Engineer through continuous learning, technical improvement and building real-world applications.',
+  episodes: [
+    {
+      code: 'S05 E01',
+      title: 'The Future Software Engineer',
+      description: 'Focused on strengthening Python programming, Data Structures and Algorithms, Object-Oriented Programming, DBMS and problem-solving skills for software engineering opportunities.',
+      tags: ['Python', 'DSA', 'OOP', 'DBMS'],
+      runtime: 'Currently Learning',
+      palette: violet,
       },
     ],
   },
@@ -508,62 +611,143 @@ export const seasons: Season[] = [
 export type TopPick = { label: string; title: string; detail: string; palette: Palette };
 
 export const topPicks: TopPick[] = [
-  { label: 'Primary language', title: 'Java', detail: 'Listed as primary on the resume • Oracle certified', palette: amber },
-  { label: 'The AI Original', title: 'PolicyGuard AI', detail: '500+ documents • 92% accuracy', palette: crimson },
-  { label: 'Biggest stage', title: 'Flipkart GRiD 7.0', detail: 'Semi-Finalist', palette: ocean },
-  { label: 'National selection', title: 'AlgoUniversity', detail: 'Tech Fellow', palette: violet },
-  { label: 'Academic high', title: 'Branch Topper', detail: '9.24 SGPA in AI & ML', palette: jade },
-  { label: 'Cloud credential', title: 'AWS AI Practitioner', detail: 'AWS Certified', palette: amber },
-  { label: 'Problems solved', title: '850+', detail: 'LeetCode 350+ • GFG 300+ • CodeChef 200+', palette: crimson },
-  { label: 'The training arc', title: '1 Year of FSD', detail: 'Technical Hub Pvt Ltd', palette: ocean },
-  { label: 'Database credential', title: 'MongoDB', detail: 'Certified Associate Developer', palette: jade },
-  { label: 'Current focus', title: 'System Design', detail: 'with Cloud (AWS) & Machine Learning', palette: violet },
+   {
+    label: 'Primary language',
+    title: 'Python',
+    detail: 'Primary programming language • Software Development',
+    palette: amber,
+  },
+  {
+    label: 'Major AI Project',
+    title: 'HRCompanion',
+    detail: 'Generative AI • Django • Employee Engagement',
+    palette: crimson,
+  },
+  {
+    label: 'Internship Experience',
+    title: 'NIT Warangal',
+    detail: 'AI-Based Autonomous Vehicle • May – June 2026',
+    palette: ocean,
+  },
+  {
+    label: 'Full-Stack Project',
+    title: 'MEDIBOT',
+    detail: 'Django • Dialogflow • AI Chatbot',
+    palette: violet,
+  },
+  {
+    label: 'Machine Learning Project',
+    title: 'Disease Detection Chatbot',
+    detail: 'Python • NLP • Machine Learning',
+    palette: jade,
+  },
+  {
+    label: 'Technical Skills',
+    title: 'AI & ML',
+    detail: 'Machine Learning • OpenCV • YOLO',
+    palette: amber,
+  },
+  {
+    label: 'Programming Languages',
+    title: 'Python • C • Java',
+    detail: 'Programming and problem-solving fundamentals',
+    palette: crimson,
+  },
+  {
+    label: 'Web Development',
+    title: 'Full-Stack Development',
+    detail: 'HTML • CSS • JavaScript • Django',
+    palette: ocean,
+  },
+  {
+    label: 'Certifications',
+    title: 'Cisco & Infosys',
+    detail: 'Python • Java • DBMS • Cybersecurity • Modern AI',
+    palette: jade,
+  },
+  {
+    label: 'Career Focus',
+    title: 'Software Engineer',
+    detail: 'Building applications with Python, Full Stack and AI',
+    palette: violet,
+  },
 ];
 
 /** Slides for the "▶ Play Intro" cinematic sequence. */
 export type IntroSlide = { kicker: string; title: string; lines: string[]; chips?: string[] };
 
 export const introSlides: IntroSlide[] = [
-  {
+   {
     kicker: 'Education',
-    title: 'B.Tech · AI & ML',
-    lines: ['Aditya Engineering College, Surampalem', 'October 2023 – Present'],
-    chips: ['CGPA 9.10'],
+    title: 'B.Tech · Computer Science',
+    lines: [
+      'Vaagdevi College of Engineering, Telangana',
+      'Final-Year Student · 2023 – 2027',
+    ],
+    chips: ['Computer Science & Engineering'],
   },
   {
     kicker: 'Skills',
-    title: 'Java first.',
-    lines: ['Python, C, C++ · React, Node.js, Express.js', 'PostgreSQL, MongoDB, MySQL · Docker, REST, JWT'],
-    chips: ['Java', 'Python', 'React', 'Node.js', 'Docker', 'PostgreSQL'],
+    title: 'Python Developer.',
+    lines: [
+      'Python, C, Java · HTML, CSS, JavaScript',
+      'Django, MySQL · Machine Learning, OpenCV, YOLO',
+    ],
+    chips: ['Python', 'Django', 'Java', 'AI & ML', 'MySQL'],
   },
   {
-    kicker: 'Training',
-    title: 'The Training Arc',
-    lines: ['One year of intensive Full‑Stack Development training', 'Trainee · Technical Hub Pvt Ltd · May 2025 – June 2026', 'Frontend · Backend · Databases · Deployment'],
+    kicker: 'Internship',
+    title: 'NIT Warangal',
+    lines: [
+      'Two-month offline internship · May – June 2026',
+      'Worked on an AI-based autonomous robotic vehicle',
+      'Computer Vision · Obstacle Detection · Robotics',
+    ],
+    chips: ['Python', 'OpenCV', 'YOLO', 'Arduino'],
   },
   {
     kicker: 'Projects',
-    title: 'Three Originals',
-    lines: ['PolicyGuard AI — 500+ documents, 92% accuracy', 'Payment Gateway — 1,000+ transactions, 99.8% uptime', 'Multi-Tenant SaaS — 50+ tenants, zero unauthorized access'],
+    title: 'Ideas into Applications',
+    lines: [
+      'HRCompanion — Generative AI-powered employee engagement platform',
+      'MEDIBOT — AI healthcare chatbot using Django and Dialogflow',
+      'Disease Detection Chatbot — Machine Learning-based project',
+    ],
+    chips: ['Generative AI', 'Django', 'Machine Learning'],
   },
   {
     kicker: 'Achievements',
-    title: 'Top Moments',
-    lines: ['Tech Fellow — AlgoUniversity', 'Semi-Finalist — Flipkart GRiD 7.0', 'AIML Branch Topper — 9.24 SGPA'],
+    title: 'Learning Beyond Classrooms',
+    lines: [
+      'Completed technical internship at NIT Warangal',
+      'Participated in SWECHA technical training',
+      'Completed multiple technical learning programs',
+    ],
+    chips: ['NIT Warangal', 'SWECHA', 'Technical Learning'],
   },
   {
     kicker: 'Certified',
-    title: '16 Certifications',
-    lines: ['AWS · MongoDB · Oracle · GitHub · Pearson', 'NPTEL · Cisco · Udemy'],
+    title: 'Technical Certifications',
+    lines: [
+      'Cisco — Python Essentials 1, Introduction to Modern AI and Networking courses',
+      'Infosys Springboard — Python, Java, C, DBMS and Cybersecurity',
+      'AICTE — PARAKH Certification',
+    ],
+    chips: ['Cisco', 'Infosys Springboard', 'AICTE'],
   },
   {
-    kicker: 'Current mission',
-    title: 'Now exploring',
-    lines: ['System Design · Cloud Computing (AWS) · Machine Learning'],
+    kicker: 'Current Mission',
+    title: 'Future Software Engineer',
+    lines: [
+      'Strengthening Python, Data Structures and Algorithms',
+      'Improving Full-Stack Development and AI/ML skills',
+      'Focused on building real-world software applications',
+    ],
+    chips: ['Software Engineering', 'Full Stack', 'Artificial Intelligence'],
   },
 ];
 
-export type ProfileId = 'sushmita' | 'recruiter' | 'developer' | 'creative';
+export type ProfileId = 'karthik' | 'recruiter' | 'developer' | 'creative';
 export type SectionId = 'about' | 'journey' | 'originals' | 'picks' | 'skills' | 'moments' | 'story';
 
 export const viewerProfiles: {
@@ -574,9 +758,9 @@ export const viewerProfiles: {
   order: SectionId[];
 }[] = [
   {
-    id: 'sushmita',
-    name: 'Sushmita',
-    blurb: 'The full series, in order',
+    id: 'karthik',
+    name: 'Karthik',
+    blurb: 'Explore my complete portfolio',
     color: '#e5132b',
     order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],
   },
@@ -604,11 +788,46 @@ export const viewerProfiles: {
 ];
 
 export const sectionMeta: Record<SectionId, { nav: string; card: string; meta: string; palette: Palette }> = {
-  about: { nav: 'About', card: 'About Me', meta: 'The Pilot • Education & training', palette: violet },
-  journey: { nav: 'Journey', card: 'My Journey', meta: `${seasons.length} Seasons • ${seasons.reduce((n, s) => n + s.episodes.length, 0)} Episodes`, palette: amber },
-  originals: { nav: 'Originals', card: 'My Projects', meta: `${projects.length} Originals • 2026`, palette: crimson },
-  picks: { nav: 'Top Picks', card: 'Top Picks', meta: 'Top 10 from the resume', palette: jade },
-  skills: { nav: 'Skills', card: 'My Skills', meta: `${skillCategories.length} Categories`, palette: ocean },
-  moments: { nav: 'Moments', card: 'My Achievements', meta: `${achievements.length} Moments • ${certifications.length} Certifications`, palette: crimson },
-  story: { nav: 'Resume', card: 'The Full Story', meta: 'Resume • View & download', palette: violet },
+  about: {
+    nav: 'About',
+    card: 'About Karthik',
+    meta: 'Introduction • Education & Background',
+    palette: violet,
+  },
+  journey: {
+    nav: 'Journey',
+    card: 'My Journey',
+    meta: `${seasons.length} Seasons • ${seasons.reduce((n, s) => n + s.episodes.length, 0)} Episodes`,
+    palette: amber,
+  },
+  originals: {
+    nav: 'Projects',
+    card: 'My Projects',
+    meta: `${projects.length} Projects • Software & AI Development`,
+    palette: crimson,
+  },
+  picks: {
+    nav: 'Highlights',
+    card: 'Career Highlights',
+    meta: 'Projects • Skills • Technical Experience',
+    palette: jade,
+  },
+  skills: {
+    nav: 'Skills',
+    card: 'Technical Skills',
+    meta: `${skillCategories.length} Skill Categories`,
+    palette: ocean,
+  },
+  moments: {
+    nav: 'Achievements',
+    card: 'My Achievements',
+    meta: `${achievements.length} Achievements • ${certifications.length} Certifications`,
+    palette: crimson,
+  },
+  story: {
+    nav: 'Resume',
+    card: 'My Resume',
+    meta: 'Education • Skills • Projects • Experience',
+    palette: violet,
+  },
 };
